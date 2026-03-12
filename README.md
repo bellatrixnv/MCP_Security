@@ -1,6 +1,6 @@
 # ORKL MCP Server
 
-![MIT License](https://img.shields.io/badge/license-MIT-green)
+![MIT License](https://img.shields.io/badge/license-MIT-green) [![MCPAmpel](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/fr0gger/MCP_Security.json)](https://mcpampel.com/repo/fr0gger/MCP_Security)
 
 A full write-up can be found here: https://blog.securitybreak.io/building-a-threat-intelligence-genai-reporter-with-orkl-and-claude-a0ae2e969693
 
